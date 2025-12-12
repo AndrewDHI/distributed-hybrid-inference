@@ -30,6 +30,9 @@ This repository currently serves as:
 The initial release does not yet include code.
 
 ## Citation
+Pakhomov, A. (2025). Distributed Hybrid Inference (DHI): 
+A Coordinatorless Architecture for Global-Scale Decentralized Neural Computation. 
+Zenodo. https://doi.org/10.5281/zenodo.17908193
 
 
 
