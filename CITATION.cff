@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Distributed Hybrid Inference (DHI): A Coordinatorless Architecture for Global-Scale Decentralized Neural Computation"
+message: "If you use or reference this work, please cite it as below."
+authors:
+  - family-names: Pakhomov
+    given-names: Andrey
+version: "1.0"
+date-released: 2025-12-12
+doi: 10.5281/zenodo.17908193
+url: https://doi.org/10.5281/zenodo.17908193
+repository-code: https://github.com/AndrewDHI/distributed-hybrid-inference
